@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>실놀이 영상 - 고양이 갤러리</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', sans-serif; background: #fef9f0; color: #333; }
+        header { background: #ffdbb5; padding: 30px 20px; text-align: center; }
+        header h1 { font-size: 2em; color: #5a3e2b; }
+        nav { background: #fff3e0; padding: 15px; text-align: center; border-bottom: 2px solid #f0d5b0; }
+        nav a { color: #5a3e2b; text-decoration: none; margin: 0 15px; font-weight: 600; }
+        nav a:hover { color: #c0814a; }
+        .container { max-width: 800px; margin: 40px auto; padding: 0 20px; }
+        .detail-video { width: 100%; border-radius: 16px; box-shadow: 0 8px 30px rgba(0,0,0,0.12); }
+        .detail-title { font-size: 2em; color: #5a3e2b; margin: 20px 0 10px; }
+        .detail-desc { color: #7a5e4b; line-height: 1.8; font-size: 1.05em; }
+        .back-link { display: inline-block; margin-top: 30px; color: #c0814a; font-weight: 600; text-decoration: none; }
+        .back-link:hover { text-decoration: underline; }
+        footer { text-align: center; padding: 30px; color: #aaa; font-size: 0.9em; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>🐱 고양이 갤러리</h1>
+    </header>
+    <nav>
+        <a href="index.html">홈</a>
+        <a href="detail1.html">상자 속 고양이</a>
+        <a href="detail2.html">이불 위 고양이</a>
+        <a href="detail5.html">연두</a>
+        <a href="detail3.html">스코티시 폴드</a>
+        <a href="detail4.html">실놀이 영상</a>
+    </nav>
+    <div class="container">
+        <video class="detail-video" controls>
+            <source src="Kitten_playing_with_yarn_202606200950.mp4" type="video/mp4">
+        </video>
+        <h2 class="detail-title">🧶 실놀이하는 아기 고양이</h2>
+        <p class="detail-desc">
+            색색의 실타래를 가지고 신나게 노는 아기 고양이의 귀여운 영상입니다.
+            실타래를 잡으려고 이리저리 뛰어다니는 모습이 사랑스럽습니다.
+            고양이의 넘치는 에너지를 영상으로 만나보세요!
+        </p>
+        <a class="back-link" href="index.html">← 메인으로 돌아가기</a>
+    </div>
+    <footer>
+        <p>&copy; 2026 고양이 갤러리</p>
+    </footer>
+</body>
+</html>

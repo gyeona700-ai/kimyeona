@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>고양이 갤러리</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', sans-serif; background: #fef9f0; color: #333; }
+        header { background: #ffdbb5; padding: 40px 20px; text-align: center; }
+        header h1 { font-size: 2.5em; color: #5a3e2b; }
+        header p { font-size: 1.1em; color: #7a5e4b; margin-top: 8px; }
+        nav { background: #fff3e0; padding: 15px; text-align: center; border-bottom: 2px solid #f0d5b0; }
+        nav a { color: #5a3e2b; text-decoration: none; margin: 0 15px; font-weight: 600; }
+        nav a:hover { color: #c0814a; }
+        .hero { max-width: 900px; margin: 40px auto; padding: 0 20px; }
+        .hero img { width: 100%; border-radius: 16px; box-shadow: 0 8px 30px rgba(0,0,0,0.12); }
+        .hero h2 { text-align: center; margin: 20px 0 10px; font-size: 1.8em; color: #5a3e2b; }
+        .hero p { text-align: center; color: #7a5e4b; line-height: 1.6; }
+        .gallery-preview { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; max-width: 900px; margin: 40px auto; padding: 0 20px; }
+        .card { background: white; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 15px rgba(0,0,0,0.08); transition: transform 0.2s; }
+        .card:hover { transform: translateY(-4px); }
+        .card img, .card video { width: 100%; height: 200px; object-fit: cover; }
+        .video-section { max-width: 900px; margin: 40px auto; padding: 0 20px; }
+        .video-section video { width: 100%; border-radius: 16px; box-shadow: 0 8px 30px rgba(0,0,0,0.12); }
+        .video-section h2 { text-align: center; margin: 20px 0 10px; font-size: 1.8em; color: #5a3e2b; }
+        .video-section p { text-align: center; color: #7a5e4b; line-height: 1.6; }
+        .card .info { padding: 15px; }
+        .card .info h3 { font-size: 1.1em; color: #5a3e2b; }
+        .card .info p { color: #7a5e4b; font-size: 0.9em; margin-top: 5px; }
+        .card .info a { display: inline-block; margin-top: 10px; color: #c0814a; font-weight: 600; text-decoration: none; }
+        .card .info a:hover { text-decoration: underline; }
+        footer { text-align: center; padding: 30px; color: #aaa; font-size: 0.9em; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>🐱 고양이 갤러리</h1>
+        <p>고양이들의 귀여운 순간들</p>
+    </header>
+    <nav>
+        <a href="index.html">홈</a>
+        <a href="detail1.html">상자 속 고양이</a>
+        <a href="detail2.html">이불 위 고양이</a>
+        <a href="detail5.html">연두</a>
+        <a href="detail3.html">스코티시 폴드</a>
+        <a href="detail4.html">실놀이 영상</a>
+    </nav>
+    <section class="hero">
+        <img src="Calico_cat_stretching_sunbeam_202606200947.jpeg" alt="햇살 속에서 기지개를 피는 고양이">
+        <h2>햇살 가득, 기지개 한 번</h2>
+        <p>따뜻한 햇살이 창문을 통해 들어오는 오후, 고양이가 여유롭게 기지개를 펴고 있습니다. 편안한 오후의 평화를 느껴보세요.</p>
+    </section>
+    <section class="video-section">
+        <video controls poster="Kitten_peeking_out_cardboard_box_202606200947.jpeg">
+            <source src="Kitten_playing_with_yarn_202606200950.mp4" type="video/mp4">
+        </video>
+        <h2>🧶 실놀이하는 아기 고양이</h2>
+        <p>색색의 실타래를 가지고 신나게 노는 아기 고양이의 모습을 영상으로 만나보세요.</p>
+    </section>
+    <div class="gallery-preview">
+        <div class="card">
+            <img src="Kitten_peeking_out_cardboard_box_202606200947.jpeg" alt="상자 속 고양이">
+            <div class="info">
+                <h3>상자 속 아기 고양이</h3>
+                <p>상자 밖을 살짝 내다보는 호기심 가득한 아기 고양이</p>
+                <a href="detail1.html">자세히 보기 →</a>
+            </div>
+        </div>
+        <div class="card">
+            <img src="Fluffy_cat_sitting_on_blanket_202606200947.jpeg" alt="이불 위 고양이">
+            <div class="info">
+                <h3>이불 위의 털뭉치</h3>
+                <p>포근한 이불 위에 앉아 있는 복슬복슬한 고양이</p>
+                <a href="detail2.html">자세히 보기 →</a>
+            </div>
+        </div>
+        <div class="card">
+            <img src="72F43067-BFBD-4AEE-9474-AFECB1455B24.JPG" alt="연두">
+            <div class="info">
+                <h3>연두</h3>
+                <p>커다란 눈동자가 매력적인 검정과 흰 털의 고양이</p>
+                <a href="detail5.html">자세히 보기 →</a>
+            </div>
+        </div>
+        <div class="card">
+            <img src="Cute_Scottish_Fold_cat_portrait_202606200947.jpeg" alt="스코티시 폴드">
+            <div class="info">
+                <h3>스코티시 폴드</h3>
+                <p>동그란 눈과 접힌 귀가 매력적인 스코티시 폴드</p>
+                <a href="detail3.html">자세히 보기 →</a>
+            </div>
+        </div>
+        <div class="card">
+            <video controls>
+                <source src="Kitten_playing_with_yarn_202606200950.mp4" type="video/mp4">
+            </video>
+            <div class="info">
+                <h3>실놀이하는 아기 고양이</h3>
+                <p>색색의 실타래를 가지고 노는 아기 고양이 영상</p>
+                <a href="detail4.html">자세히 보기 →</a>
+            </div>
+        </div>
+    </div>
+    <footer>
+        <p>&copy; 2026 고양이 갤러리</p>
+    </footer>
+</body>
+</html>
